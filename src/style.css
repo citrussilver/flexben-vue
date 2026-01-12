@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+/* @import 'flowbite'; */
+
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+@source "../node_modules/flowbite-datepicker";
+
+@layer base {
+  body {
+    @apply font-sans;
+  }
+
+  /* Prevent layout shift when scrollbar appears/disappears */
+  html {
+    scrollbar-gutter: stable;
+  }
+
+  /* Ensure consistent scrollbar width across browsers */
+  body {
+    overflow-y: scroll;
+  }
+}
+
+@theme {
+  /* Fonts */
+
+  /* Koi Fish in the Pond */
+  --color-electric-red: rgb(231, 15, 0);
+  --color-tawny: rgb(215, 93, 0);
+  --color-harvest-gold: rgb(230, 145, 0);
+  --color-pale-silver: rgb(200, 193, 186);
+  --color-vampire-black: rgb(5, 6, 6);
+
+  /*  */
+  --color-lite-steel-blue: rgb(175, 197, 220);
+
+  /* A Bird In The Grassland */
+  --color-crayolas-outerspace: rgb(45, 52, 72);
+  --color-crayolas-gold: rgb(236, 192, 134);
+  --color-alabaster: rgb(241, 237, 233);
+  --color-olivine-500: rgb(166, 167, 106);
+  --color-moss-green: rgb(143, 142, 102);
+
+  /* Dried Leaves Of Cabbage */
+
+  --color-shadow-blue: rgb(128, 141, 163);
+  --color-auro-metal-saurus: rgb(109, 115, 126);
+  --color-cadet: rgb(91, 106, 111);
+
+  /* Zen Design */
+  --color-royal-brown: rgb(86, 70, 53);
+  --color-beaver: rgb(158, 136, 111);
+  --color-dark-vanilla: rgb(210, 192, 167);
+  --color-white-coffee: rgb(230, 221, 212);
+  --color-mid-green-yellow: rgb(171, 187, 108);
+  --color-palm-leaf: rgb(136, 157, 53);
+
+  --color-dark-elec-blue-400: rgb(91, 111, 120);
+  --color-black-choco: rgb(31, 23, 20);
+
+  /* Submit Button Colors */
+  --color-flexben-blue: rgb(21, 58, 96);
+  --color-flexben-pressed: rgba(47, 89, 139, 1);
+  --color-flexben-lred: rgba(254, 242, 242, 1);
+  --color-flexben-yellow: rgba(254, 245, 231, 1);
+  --color-flexben-gray: #f9f9f9;
+  --color-flexben-skyblue: rgba(59, 130, 246, 1);
+  --color-flexben-inform: #eff6ff;
+  --color-flexben-sorting: #cccccc66;
+}

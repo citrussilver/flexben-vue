@@ -1,0 +1,111 @@
+/* @import "tailwindcss"; */
+/* @import "tailwindcss-primeui"; */
+/* @plugin '@tailwindcss/forms'; */
+
+/* @custom-variant dark (&:is(.dark *)); */
+
+/* @theme {
+  --font-sans:
+    Figtree, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+    'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+
+  --color-jp-indigo: rgb(41, 61, 77);
+  --color-ceil: rgb(147, 174, 197);
+  --color-lite-steel-blue: rgb(175, 197, 220);
+  --color-columbia-blue: rgb(198, 214, 226);
+  --color-azureish-white: rgb(216, 227, 235);
+  --color-anti-flash-white: rgb(235, 242, 246);
+  --color-pastel-gray: rgb(201, 213, 192);
+  --color-beige: rgb(245, 238, 223);
+  --color-timberwolf: rgb(224, 220, 209);
+  --color-spanish-gray: rgb(156, 156, 156);
+  --color-independence: rgb(81, 73, 99);
+  --color-cafe-noir: rgb(78, 46, 29);
+  --color-black-choco: rgb(31, 23, 20);
+  --color-munsell-yellow: rgb(244, 203, 1);
+  --color-yellow-orange: rgb(255, 152, 10);
+  --color-inbike-green: rgb(111, 201, 209);
+  --color-inbike-dgreen: rgb(68, 97, 99);
+  --color-quincy: rgb(113, 81, 72);
+  --color-snow: rgb(255, 251, 252);
+  --color-lotion: rgb(252, 252, 252);
+} */
+
+/*
+  The default border color has changed to `currentcolor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+/* @layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+} */
+
+/* Sidebar scrollbar fixes */
+.no-scrollbar {
+  -ms-overflow-style: none; /* Internet Explorer 10+ */
+  scrollbar-width: none; /* Firefox */
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+
+/* Prevent body scroll when mobile sidebar is open */
+body.sidebar-open {
+  overflow: hidden !important;
+  height: 100vh !important;
+}
+
+/* iPad and tablet specific improvements */
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* Better touch targets for iPad */
+  .sidebar-menu-item {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  /* Improved hover states for iPad */
+  .sidebar-menu-item:hover {
+    background-color: rgba(59, 130, 246, 0.1);
+    transition: background-color 0.2s ease;
+  }
+
+  /* Better text visibility on iPad */
+  .sidebar-text {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+}
+
+/* iPad Pro specific adjustments */
+@media (min-width: 1024px) and (max-width: 1366px) {
+  .sidebar-menu-item {
+    min-height: 48px;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  /* Better touch feedback */
+  .sidebar-menu-item:active {
+    transform: scale(0.98);
+    transition: transform 0.1s ease;
+  }
+
+  /* Prevent text selection on touch */
+  .sidebar-menu-item {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }
+}
